@@ -11,6 +11,7 @@ path      : Blue Team / SOC → Offensive Security || AI Security
 detection engineering, log ingestion, and threat hunting lab:  <a href="https://github.com/bynescat/wazuh-homelab.git"><b>wazuh-homelab</b></a> 
 
 
+
 ## `$ cat /etc/languages`
 
 ```text
