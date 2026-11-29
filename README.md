@@ -7,7 +7,9 @@ location  : Amsterdam, North Holland, Netherlands
 path      : Blue Team / SOC → Offensive Security || AI Security
 ```
 
-## `$ cd ./<a href="https://elena-lucero.github.io/"><b>portfolio</b></a>`
+## `$ cd ./portfolio`
+
+Detection engineering, log ingestion, and threat hunting lab:  <a href="https://github.com/bynescat/wazuh-homelab.git</b></a>
 
 ## `$ cat /etc/languages`
 
