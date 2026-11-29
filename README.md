@@ -9,8 +9,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
-
 ## `$ whoami`
 
 ```text
@@ -34,8 +32,7 @@ hands-on security lab for log ingestion, detection rules, and threat hunting not
 German (native)
 English (fluent)
 ```
-<br>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3EC6D6&height=110&section=footer" width="100%" alt="footer">
