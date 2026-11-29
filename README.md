@@ -6,7 +6,7 @@
 
 ```text
 name      : Francesca
-location  : Amsterdam, North Holland, Netherlands
+location  : Amsterdam, Netherlands
 path      : Blue Team / SOC → Offensive Security || AI Security
 ```
 <br>
