@@ -1,17 +1,17 @@
 
-##$ whoami
+## ´$ whoami´
 
-```bash
+```text
 name      : Francesca
 location  : Amsterdam, North Holland, Netherlands
 path      : Blue Team / SOC → Offensive Security || AI Security
 ```
 
-##$ cd ./portfolio
+## ´$ cd ./<a href="https://elena-lucero.github.io/"><b>portfolio</b></a>´
 
-##$ cat /etc/languages
+## ´$ cat /etc/languages´
 
-```bash
+```text
 German (native)
 English (fluent)
 ```
