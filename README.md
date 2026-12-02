@@ -14,8 +14,6 @@ path      : Blue Team / SOC → Cloud Security || AI Security
 
 ## `$ cd ./portfolio`
 
-hands-on security lab for log ingestion, detection rules, and threat hunting notes:
-
 **Wazuh SIEM/XDR Home Lab:** Deployed a single-node Wazuh 4.14 stack (Docker Compose, TLS) on
 Ubuntu Linux with a VirtualBox Ubuntu Server endpoint, to ingest endpoint logs and practice alert triage.
 
