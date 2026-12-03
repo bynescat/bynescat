@@ -16,18 +16,18 @@ path      : Blue Team / SOC → Offensive Security || Cloud Security
 
 ```text
 • Wazuh SIEM/XDR Home Lab: Deployed a single-node Wazuh 4.14 stack (Docker Compose, TLS) on
-Ubuntu Linux with a VirtualBox Ubuntu Server endpoint, to ingest endpoint logs and practice alert triage.
+  Ubuntu Linux with a VirtualBox Ubuntu Server endpoint, to ingest endpoint logs and practice alert triage.
 
 • Lab Hardening & Network Segmentation: Rotated default admin and API credentials, bound management
-APIs to loopback, and enforced Docker-aware firewall rules (ufw + DOCKER-USER). Isolated the endpoint on
-a host-only network and verified exposure with ss and remote port tests.
+  APIs to loopback, and enforced Docker-aware firewall rules (ufw + DOCKER-USER). Isolated the endpoint on
+  a host-only network and verified exposure with ss and remote port tests.
 
 • Endpoint Monitoring & Log Analysis: Enrolled a version-pinned Wazuh agent with FIM, SCA (CIS
-benchmark) and rootcheck. Matched raw auth.log events to Wazuh alerts mapped to MITRE ATT&CK and
-counted failed logins per source IP with grep, cut, sort and uniq.
+  benchmark) and rootcheck. Matched raw auth.log events to Wazuh alerts mapped to MITRE ATT&CK and
+  counted failed logins per source IP with grep, cut, sort and uniq.
 
 • In progress: Custom Wazuh correlation rules and OpenSearch dashboards for SSH brute-force detection;
-attack simulation (Nmap/tcpdump reconnaissance, brute force, persistence) with ticket-style triage reports.
+  attack simulation (Nmap/tcpdump reconnaissance, brute force, persistence) with ticket-style triage reports.
 ```
 <br>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
