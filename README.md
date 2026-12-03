@@ -6,8 +6,8 @@
 
 ```text
 name      : Francesca
-location  : Amsterdam, Netherlands
-path      : Blue Team / SOC → Cloud Security || AI Security
+location  : Munich, Germany 
+path      : Blue Team / SOC → Offensive Security || Cloud Security
 ```
 <br>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
