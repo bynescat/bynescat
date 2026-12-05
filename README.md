@@ -31,7 +31,7 @@ path      : Blue Team / SOC → Offensive Security || Cloud Security
 • Detection Engineering: Built a custom Wazuh correlation rule for SSH brute force that counts failed logins for existing and non-existent accounts together, closing a gap in the built-in rules.
   Debugged it with wazuh-logtest verbose mode after a failed live test and validated it with real attacks (MITRE ATT&CK T1110.001).
 
-In progress: Attack simulation (Nmap/tcpdump reconnaissance, brute force, persistence) with ticket-style triage reports.
+  In progress: Attack simulation (Nmap/tcpdump reconnaissance, brute force, persistence) with ticket-style triage reports.
 ```
 <br>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
