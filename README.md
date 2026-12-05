@@ -28,7 +28,8 @@ path      : Blue Team / SOC → Offensive Security || Cloud Security
 
 • SIEM Automation: Wrote a Bash script that authenticates to the Wazuh REST API with a token and reports agent health (curl, jq), with exit codes for failure handling.
 
-• Detection Engineering: Built a custom Wazuh correlation rule for SSH brute force that counts failed logins for existing and non-existent accounts together, closing a gap in the built-in rules. Debugged it    with wazuh-logtest verbose mode after a failed live test and validated it with real attacks (MITRE ATT&CK T1110.001).
+• Detection Engineering: Built a custom Wazuh correlation rule for SSH brute force that counts failed logins for existing and non-existent accounts together, closing a gap in the built-in rules. Debugged it
+  with wazuh-logtest verbose mode after a failed live test and validated it with real attacks (MITRE ATT&CK T1110.001).
 
 In progress: Attack simulation (Nmap/tcpdump reconnaissance, brute force, persistence) with ticket-style triage reports.
 ```
